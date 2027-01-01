@@ -1,0 +1,16 @@
+{
+  "name": "Vendor (Month Year)",
+  "vendor": "Vendor",
+  "date": "2027-01-31",
+  "summary": "One or two sentences: what happened, and what to keep in mind when an indicator matches.",
+  "sources": [
+    "https://link-to-where-the-indicators-were-published"
+  ],
+  "indicators": [
+    "192.0.2.10",
+    "198.51.100.0/24",
+    "Python-urllib/3.6",
+    "00000000-0000-0000-0000-000000000000",
+    "AppName: Vendor"
+  ]
+}

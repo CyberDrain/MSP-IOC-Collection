@@ -1,0 +1,11 @@
+{
+  "name": "Simplesat (December 2026)",
+  "vendor": "Simplesat",
+  "date": "2026-12-25",
+  "summary": "An attacker read the connection details of Simplesat's integrations. Simplesat names these two addresses and says the list is not complete.",
+  "sources": [],
+  "indicators": [
+    "43.108.89.141",
+    "43.108.105.43"
+  ]
+}

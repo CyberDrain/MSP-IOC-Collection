@@ -1,5 +1,45 @@
 [
   {
+    "id": "foxit-2026-12",
+    "name": "Foxit Admin Console (December 2026)",
+    "vendor": "Foxit",
+    "date": "2026-12-31",
+    "summary": "Attackers took customer integration credentials from Foxit Admin Console and on 31 December, 07:18 to 07:34 UTC, signed in with client secrets to Foxit single sign-on and directory sync apps. The app is your own registration, so it is found by name. python-requests is a common tool, so a user agent match without the address is weak.",
+    "sources": [
+      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    ],
+    "indicators": [
+      "149.88.98.71",
+      "python-requests/2.34.2",
+      "AppName: Foxit"
+    ]
+  },
+  {
+    "id": "synnex-au-2026-12",
+    "name": "Synnex Australia partner access (December 2026, not confirmed)",
+    "vendor": "Synnex Australia",
+    "date": "2026-12-27",
+    "summary": "Community report, not confirmed by Synnex: a technician sign-in was used against customer tenants over partner access on 27 December, 05:49 to 09:32 UTC, from home tenant 28e03550-b9f0-4a7d-9d97-2ff4febb2f61, as non-interactive user sign-ins. Synnex's normal automation uses the same app and address range with a Java user agent, so a match on the app or the range alone is expected. Look for the three together.",
+    "sources": [],
+    "indicators": [
+      "897beb0f-6dd1-4d1c-94c9-7aee9e4d2b18",
+      "52.147.33.0/24",
+      "Chrome/124.0 Safari/537.36"
+    ]
+  },
+  {
+    "id": "simplesat-2026-12",
+    "name": "Simplesat (December 2026)",
+    "vendor": "Simplesat",
+    "date": "2026-12-25",
+    "summary": "An attacker read the connection details of Simplesat's integrations. Simplesat names these two addresses and says the list is not complete.",
+    "sources": [],
+    "indicators": [
+      "43.108.89.141",
+      "43.108.105.43"
+    ]
+  },
+  {
     "id": "thread-2026-12",
     "name": "Thread (December 2026)",
     "vendor": "Thread",
@@ -99,21 +139,6 @@
     ]
   },
   {
-    "id": "foxit-2026-12",
-    "name": "Foxit Admin Console (December 2026)",
-    "vendor": "Foxit",
-    "date": "2026-12-31",
-    "summary": "Attackers took customer integration credentials from Foxit Admin Console and on 31 December, 07:18 to 07:34 UTC, signed in with client secrets to Foxit single sign-on and directory sync apps. The app is your own registration, so it is found by name. python-requests is a common tool, so a user agent match without the address is weak.",
-    "sources": [
-      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
-    ],
-    "indicators": [
-      "149.88.98.71",
-      "python-requests/2.34.2",
-      "AppName: Foxit"
-    ]
-  },
-  {
     "id": "rewst-2026-12",
     "name": "Rewst (December 2026)",
     "vendor": "Rewst",
@@ -201,31 +226,6 @@
       "196.156.198.224",
       "200.26.177.53",
       "201.32.180.45"
-    ]
-  },
-  {
-    "id": "simplesat-2026-12",
-    "name": "Simplesat (December 2026)",
-    "vendor": "Simplesat",
-    "date": "2026-12-25",
-    "summary": "An attacker read the connection details of Simplesat's integrations. Simplesat names these two addresses and says the list is not complete.",
-    "sources": [],
-    "indicators": [
-      "43.108.89.141",
-      "43.108.105.43"
-    ]
-  },
-  {
-    "id": "synnex-au-2026-12",
-    "name": "Synnex Australia partner access (December 2026, not confirmed)",
-    "vendor": "Synnex Australia",
-    "date": "2026-12-27",
-    "summary": "Community report, not confirmed by Synnex: a technician sign-in was used against customer tenants over partner access on 27 December, 05:49 to 09:32 UTC, from home tenant 28e03550-b9f0-4a7d-9d97-2ff4febb2f61, as non-interactive user sign-ins. Synnex's normal automation uses the same app and address range with a Java user agent, so a match on the app or the range alone is expected. Look for the three together.",
-    "sources": [],
-    "indicators": [
-      "897beb0f-6dd1-4d1c-94c9-7aee9e4d2b18",
-      "52.147.33.0/24",
-      "Chrome/124.0 Safari/537.36"
     ]
   }
 ]

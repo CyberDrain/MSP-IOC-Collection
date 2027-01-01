@@ -1,0 +1,19 @@
+{
+  "name": "MSPbots (December 2026)",
+  "vendor": "MSPbots",
+  "date": "2026-12-13",
+  "summary": "Activity in Microsoft 365 tenants through the MSPbots integration, as analysed by Guardz. 192.34.22.4 is MSPbots' own address, so on its own it also matches normal traffic. The three ranges are rated low confidence (likely proxies).",
+  "sources": [
+    "https://guardz.com/blog/mspbots-breach-microsoft-365/"
+  ],
+  "indicators": [
+    "173.211.46.148",
+    "118.179.136.122",
+    "192.34.22.4",
+    "102.206.48.0/22",
+    "150.40.118.0/23",
+    "31.58.214.0/24",
+    "Python-urllib/3.6",
+    "AppName: MSPbots"
+  ]
+}

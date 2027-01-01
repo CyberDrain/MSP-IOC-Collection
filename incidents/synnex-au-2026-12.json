@@ -1,0 +1,12 @@
+{
+  "name": "Synnex Australia partner access (December 2026, not confirmed)",
+  "vendor": "Synnex Australia",
+  "date": "2026-12-27",
+  "summary": "Community report, not confirmed by Synnex: a technician sign-in was used against customer tenants over partner access on 27 December, 05:49 to 09:32 UTC, from home tenant 28e03550-b9f0-4a7d-9d97-2ff4febb2f61, as non-interactive user sign-ins. Synnex's normal automation uses the same app and address range with a Java user agent, so a match on the app or the range alone is expected. Look for the three together.",
+  "sources": [],
+  "indicators": [
+    "897beb0f-6dd1-4d1c-94c9-7aee9e4d2b18",
+    "52.147.33.0/24",
+    "Chrome/124.0 Safari/537.36"
+  ]
+}
