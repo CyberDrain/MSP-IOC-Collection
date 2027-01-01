@@ -13,7 +13,9 @@
       "149.88.98.71",
       "python-requests/2.34.2",
       "AppName: Foxit"
-    ]
+    ],
+    "start": "2026-12-31T07:18Z",
+    "end": "2026-12-31T07:34Z"
   },
   {
     "id": "synnex-au-2026-12",
@@ -30,7 +32,9 @@
       "0643cdef-2225-439b-a96c-93cb955d550b",
       "52.147.33.0/24",
       "Chrome/124.0 Safari/537.36"
-    ]
+    ],
+    "start": "2026-12-27T03:51Z",
+    "end": "2026-12-27T09:32Z"
   },
   {
     "id": "halopsa-2026-12",
@@ -140,7 +144,9 @@
       "186.227.18.95",
       "2802:8010:341b:7601:bd67:9359:a0d3:ad03",
       "2001:fb1:14e:3256:6a8f:c9ff:fe20:4bd9"
-    ]
+    ],
+    "start": "2026-12-21",
+    "end": "2026-12-23"
   },
   {
     "id": "thread-2026-12",
@@ -219,14 +225,16 @@
       "python-requests/2.34.0",
       "python-requests/2.34.2",
       "curl/7.88.1"
-    ]
+    ],
+    "start": "2026-12-20",
+    "end": "2026-12-21"
   },
   {
     "id": "dicker-data-2026-12",
     "name": "Dicker Data partner access (December 2026)",
     "vendor": "Dicker Data",
     "date": "2026-12-19",
-    "summary": "Attackers used Dicker Data's Microsoft partner access on 19 and 20 December to create admin accounts in customer tenants. Dicker Data says to look at sign-ins from anywhere in these three ranges. Also check by hand for accounts and apps whose names start with zz, zed or gdapops followed by numbers, which the lookup does not search for.",
+    "summary": "Attackers used Dicker Data's Microsoft partner access on 19 and 20 December to create admin accounts in customer tenants. Dicker Data says to look at sign-ins from anywhere in these three ranges, and at accounts and apps whose names start with zz, zed or gdapops followed by numbers. An account or app that merely starts with zz or zed, without the numbers, is probably your own.",
     "sources": [
       "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
       "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
@@ -234,8 +242,16 @@
     "indicators": [
       "38.179.74.0/24",
       "149.126.93.0/24",
-      "154.64.155.0/24"
-    ]
+      "154.64.155.0/24",
+      "UserName: zz",
+      "UserName: zed",
+      "UserName: gdapops",
+      "AppName: zz",
+      "AppName: zed",
+      "AppName: gdapops"
+    ],
+    "start": "2026-12-19",
+    "end": "2026-12-20"
   },
   {
     "id": "ivanti-itsm-2026-12",
@@ -274,7 +290,9 @@
       "101.32.207.229",
       "129.226.67.248",
       "AppName: Ivanti"
-    ]
+    ],
+    "start": "2026-12-18",
+    "end": "2026-12-21"
   },
   {
     "id": "mspbots-2026-12",
@@ -454,7 +472,9 @@
       "130.131.144.244",
       "135.233.107.143",
       "172.215.180.155"
-    ]
+    ],
+    "start": "2026-11-06",
+    "end": "2026-11-07"
   },
   {
     "id": "connectwise-cloud-backup-2026-10",
@@ -478,6 +498,8 @@
       "0de14c77-b9b0-4137-9360-34878a929827",
       "412dcf96-176d-4b3a-a1b0-4981ad66971e",
       "b2b55f5b-7758-4719-8d8f-88ae172e6bdb"
-    ]
+    ],
+    "start": "2026-10-15",
+    "end": "2026-10-15"
   }
 ]

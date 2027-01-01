@@ -3,6 +3,7 @@
     python build.py          checks the incidents and writes collection.json
     python build.py --check  checks the incidents only
 """
+import datetime
 import json
 import pathlib
 import re
@@ -10,6 +11,19 @@ import sys
 
 root = pathlib.Path(__file__).parent
 fields = ["name", "vendor", "date", "summary", "sources", "indicators"]
+optional = ["start", "end"]
+
+
+def moment(value):
+    """A reported start or end: YYYY-MM-DD, or YYYY-MM-DDTHH:MMZ with optional seconds, in UTC."""
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2})?Z)?", value):
+        return None
+    try:
+        return datetime.datetime.fromisoformat(value.replace("Z", "+00:00") if "T" in value else value + "T00:00:00+00:00")
+    except ValueError:
+        return None
+
+
 errors = []
 collection = []
 
@@ -34,7 +48,15 @@ for path in sorted((root / "incidents").glob("*.json")):
     if not isinstance(incident["sources"], list):
         errors.append(f"{path.name}: sources must be a list, which may be empty")
         continue
-    collection.append({"id": path.stem, **{field: incident[field] for field in fields}})
+    window = {field: incident[field] for field in optional if field in incident}
+    bad = [field for field, value in window.items() if moment(value) is None]
+    if bad:
+        errors.append(f"{path.name}: {' and '.join(bad)} must be YYYY-MM-DD or YYYY-MM-DDTHH:MMZ, in UTC")
+        continue
+    if len(window) == 2 and moment(window["start"]) > moment(window["end"]):
+        errors.append(f"{path.name}: start must not be after end")
+        continue
+    collection.append({"id": path.stem, **{field: incident[field] for field in fields}, **window})
 
 if errors:
     print("\n".join(errors))

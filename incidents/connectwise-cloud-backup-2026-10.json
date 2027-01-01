@@ -2,6 +2,8 @@
   "name": "ConnectWise Cloud Backup (October 2026)",
   "vendor": "ConnectWise",
   "date": "2026-10-15",
+  "start": "2026-10-15",
+  "end": "2026-10-15",
   "summary": "A ConnectWise Cloud Backup (formerly SkyKick) credential was used on 15 October to sign in to customer tenants, and the related Cloud Management apps then took admin roles and added secrets to other apps. The four addresses are the attacker's. The seven app ids are ConnectWise's own apps: finding one installed is expected if you used the product, so look at secrets added and changes made rather than at the app being there.",
   "sources": [
     "https://www.mitiga.io/blog/connectwise-breach-entra-app-abuse",

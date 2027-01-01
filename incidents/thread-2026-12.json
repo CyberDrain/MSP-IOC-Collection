@@ -2,6 +2,8 @@
   "name": "Thread (December 2026)",
   "vendor": "Thread",
   "date": "2026-12-20",
+  "start": "2026-12-20",
+  "end": "2026-12-21",
   "summary": "Unauthorized activity in Thread's production environment. Covers the attack addresses of 20 and 21 December, the addresses that probed beforehand, and the attacker's user agents. Thread also lists a bare Mozilla/5.0 and Chrome/120 on Linux; those are left out because they match ordinary browsers.",
   "sources": [
     "https://trust.getthread.com/updates"

@@ -2,6 +2,8 @@
   "name": "MSP Process (November 2026)",
   "vendor": "MSP Process",
   "date": "2026-11-06",
+  "start": "2026-11-06",
+  "end": "2026-11-07",
   "summary": "Attackers took integration secrets and admin tokens from MSP Process and used them in customer tenants on 6 and 7 November. Most of these addresses are shared Microsoft Azure addresses, so a match is weak unless it comes with an unexpected app credential, role assignment or account. The MSP Process apps can appear as Authenticator, Password Reset, Contacts Sync or Identity Management; they are not searched by name because Microsoft's own apps use similar names. MSP Process's own address is 64.236.54.139.",
   "sources": [
     "https://www.thestack.technology/msp-software-firm-hacked-with-customer-entra-environments-now-getting-pwned/",

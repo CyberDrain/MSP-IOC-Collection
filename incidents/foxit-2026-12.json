@@ -2,6 +2,8 @@
   "name": "Foxit Admin Console (December 2026)",
   "vendor": "Foxit",
   "date": "2026-12-31",
+  "start": "2026-12-31T07:18Z",
+  "end": "2026-12-31T07:34Z",
   "summary": "Attackers took customer integration credentials from Foxit Admin Console and on 31 December, 07:18 to 07:34 UTC, signed in with client secrets to Foxit single sign-on and directory sync apps. The app is your own registration, so it is found by name. python-requests is a common tool, so a user agent match without the address is weak. Foxit's own addresses 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211 are legitimate; sign-ins to the Foxit app from anywhere else deserve a look.",
   "sources": [
     "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",

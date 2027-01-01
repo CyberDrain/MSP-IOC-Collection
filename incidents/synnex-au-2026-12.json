@@ -2,6 +2,8 @@
   "name": "Synnex Australia partner access (December 2026)",
   "vendor": "Synnex Australia",
   "date": "2026-12-27",
+  "start": "2026-12-27T03:51Z",
+  "end": "2026-12-27T09:32Z",
   "summary": "Confirmed by Synnex: a technician sign-in was used against customer tenants over partner access on 27 December, 05:49 to 09:32 UTC, from home tenant 28e03550-b9f0-4a7d-9d97-2ff4febb2f61, as non-interactive user sign-ins. Synnex's normal automation uses the same app and address range with a Java user agent, so a match on the app or the range alone is expected. Look for the three together. The second app id was used for app sign-ins that all failed; a failed sign-in by it alone does not mean access.",
   "sources": [
     "https://www.triskelelabs.com/resources/synnex-australia-compromise-how-to-check-partner-access-to-your-microsoft-365-and-azure-tenants",

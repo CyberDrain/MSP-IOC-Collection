@@ -2,7 +2,9 @@
   "name": "Dicker Data partner access (December 2026)",
   "vendor": "Dicker Data",
   "date": "2026-12-19",
-  "summary": "Attackers used Dicker Data's Microsoft partner access on 19 and 20 December to create admin accounts in customer tenants. Dicker Data says to look at sign-ins from anywhere in these three ranges. Also check by hand for accounts and apps whose names start with zz, zed or gdapops followed by numbers, which the lookup does not search for.",
+  "start": "2026-12-19",
+  "end": "2026-12-20",
+  "summary": "Attackers used Dicker Data's Microsoft partner access on 19 and 20 December to create admin accounts in customer tenants. Dicker Data says to look at sign-ins from anywhere in these three ranges, and at accounts and apps whose names start with zz, zed or gdapops followed by numbers. An account or app that merely starts with zz or zed, without the numbers, is probably your own.",
   "sources": [
     "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
     "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
@@ -10,6 +12,12 @@
   "indicators": [
     "38.179.74.0/24",
     "149.126.93.0/24",
-    "154.64.155.0/24"
+    "154.64.155.0/24",
+    "UserName: zz",
+    "UserName: zed",
+    "UserName: gdapops",
+    "AppName: zz",
+    "AppName: zed",
+    "AppName: gdapops"
   ]
 }
