@@ -1,0 +1,18 @@
+{
+  "name": "HaloPSA Halo2Shell (December 2026)",
+  "vendor": "HaloPSA",
+  "date": "2026-12-27",
+  "summary": "Attacks on self-hosted HaloPSA servers with the public Halo2Shell exploit. These addresses attacked Halo servers, so a match in Microsoft 365 means the same party also touched the tenant. The generic python-requests and curl user agents seen in the attack are left out.",
+  "sources": [
+    "https://www.huntress.com/blog/halo2shell-halopsa",
+    "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+  ],
+  "indicators": [
+    "103.77.192.145",
+    "69.8.133.250",
+    "213.218.161.200",
+    "95.139.171.96",
+    "Halo2Shell/1.0",
+    "Halo2Shell-probe/1.0"
+  ]
+}

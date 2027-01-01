@@ -4,9 +4,10 @@
     "name": "Foxit Admin Console (December 2026)",
     "vendor": "Foxit",
     "date": "2026-12-31",
-    "summary": "Attackers took customer integration credentials from Foxit Admin Console and on 31 December, 07:18 to 07:34 UTC, signed in with client secrets to Foxit single sign-on and directory sync apps. The app is your own registration, so it is found by name. python-requests is a common tool, so a user agent match without the address is weak.",
+    "summary": "Attackers took customer integration credentials from Foxit Admin Console and on 31 December, 07:18 to 07:34 UTC, signed in with client secrets to Foxit single sign-on and directory sync apps. The app is your own registration, so it is found by name. python-requests is a common tool, so a user agent match without the address is weak. Foxit's own addresses 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211 are legitimate; sign-ins to the Foxit app from anywhere else deserve a look.",
     "sources": [
-      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "https://intel.threadlinqs.com/threat/TL-2027-0001"
     ],
     "indicators": [
       "149.88.98.71",
@@ -19,12 +20,35 @@
     "name": "Synnex Australia partner access (December 2026)",
     "vendor": "Synnex Australia",
     "date": "2026-12-27",
-    "summary": "Confirmed by Synnex: a technician sign-in was used against customer tenants over partner access on 27 December, 05:49 to 09:32 UTC, from home tenant 28e03550-b9f0-4a7d-9d97-2ff4febb2f61, as non-interactive user sign-ins. Synnex's normal automation uses the same app and address range with a Java user agent, so a match on the app or the range alone is expected. Look for the three together.",
-    "sources": [],
+    "summary": "Confirmed by Synnex: a technician sign-in was used against customer tenants over partner access on 27 December, 05:49 to 09:32 UTC, from home tenant 28e03550-b9f0-4a7d-9d97-2ff4febb2f61, as non-interactive user sign-ins. Synnex's normal automation uses the same app and address range with a Java user agent, so a match on the app or the range alone is expected. Look for the three together. The second app id was used for app sign-ins that all failed; a failed sign-in by it alone does not mean access.",
+    "sources": [
+      "https://www.triskelelabs.com/resources/synnex-australia-compromise-how-to-check-partner-access-to-your-microsoft-365-and-azure-tenants",
+      "https://blog.ciaops.com/2026/12/29/the-synnex-australia-compromise-what-huntress-found-and-how-to-check-and-fix-it-with-grok-bot/"
+    ],
     "indicators": [
       "897beb0f-6dd1-4d1c-94c9-7aee9e4d2b18",
+      "0643cdef-2225-439b-a96c-93cb955d550b",
       "52.147.33.0/24",
       "Chrome/124.0 Safari/537.36"
+    ]
+  },
+  {
+    "id": "halopsa-2026-12",
+    "name": "HaloPSA Halo2Shell (December 2026)",
+    "vendor": "HaloPSA",
+    "date": "2026-12-27",
+    "summary": "Attacks on self-hosted HaloPSA servers with the public Halo2Shell exploit. These addresses attacked Halo servers, so a match in Microsoft 365 means the same party also touched the tenant. The generic python-requests and curl user agents seen in the attack are left out.",
+    "sources": [
+      "https://www.huntress.com/blog/halo2shell-halopsa",
+      "https://www.usehalo.com/checking-for-a-halo2shell-exploit"
+    ],
+    "indicators": [
+      "103.77.192.145",
+      "69.8.133.250",
+      "213.218.161.200",
+      "95.139.171.96",
+      "Halo2Shell/1.0",
+      "Halo2Shell-probe/1.0"
     ]
   },
   {
@@ -37,6 +61,85 @@
     "indicators": [
       "43.108.89.141",
       "43.108.105.43"
+    ]
+  },
+  {
+    "id": "zomentum-2026-12",
+    "name": "Zomentum (December 2026)",
+    "vendor": "Zomentum",
+    "date": "2026-12-23",
+    "summary": "Attackers took cloud credentials from Zomentum's build systems on 23 December and read stored customer integration keys. The list holds the addresses of both attack waves and of the trial signups on 21 and 22 December. Zomentum says most are rotating residential and proxy addresses and the second wave is only partly listed, so no match does not clear a tenant.",
+    "sources": [
+      "https://status.zomentum.com/incidents/hcbr8481qblb"
+    ],
+    "indicators": [
+      "170.244.28.203",
+      "187.35.52.12",
+      "73.118.194.42",
+      "192.255.99.50",
+      "72.49.251.209",
+      "216.93.192.9",
+      "129.212.68.127",
+      "172.115.49.81",
+      "74.244.157.51",
+      "47.151.162.229",
+      "97.180.122.105",
+      "153.66.43.200",
+      "173.242.254.24",
+      "24.159.121.122",
+      "213.174.5.190",
+      "187.120.20.226",
+      "202.51.197.157",
+      "41.76.35.85",
+      "189.90.107.40",
+      "58.10.51.17",
+      "91.182.19.184",
+      "131.0.35.234",
+      "123.192.178.59",
+      "179.1.77.254",
+      "182.8.250.218",
+      "179.57.199.61",
+      "146.255.74.69",
+      "182.5.190.107",
+      "186.251.15.108",
+      "191.241.73.60",
+      "190.248.232.108",
+      "138.97.68.179",
+      "178.87.99.152",
+      "181.53.99.54",
+      "188.52.134.139",
+      "90.17.92.147",
+      "191.248.176.168",
+      "103.215.54.97",
+      "102.24.168.52",
+      "187.246.22.130",
+      "186.109.139.229",
+      "154.3.61.233",
+      "187.255.99.143",
+      "154.249.157.26",
+      "5.46.82.35",
+      "201.176.17.240",
+      "168.227.222.227",
+      "168.196.138.26",
+      "5.34.57.51",
+      "45.227.58.15",
+      "123.194.163.146",
+      "36.75.106.148",
+      "200.165.219.58",
+      "138.0.64.52",
+      "181.229.29.192",
+      "186.48.137.20",
+      "179.177.185.75",
+      "153.67.183.101",
+      "79.116.209.206",
+      "179.51.111.76",
+      "170.80.101.175",
+      "45.175.114.187",
+      "103.135.90.109",
+      "82.167.10.98",
+      "186.227.18.95",
+      "2802:8010:341b:7601:bd67:9359:a0d3:ad03",
+      "2001:fb1:14e:3256:6a8f:c9ff:fe20:4bd9"
     ]
   },
   {
@@ -116,6 +219,61 @@
       "python-requests/2.34.0",
       "python-requests/2.34.2",
       "curl/7.88.1"
+    ]
+  },
+  {
+    "id": "dicker-data-2026-12",
+    "name": "Dicker Data partner access (December 2026)",
+    "vendor": "Dicker Data",
+    "date": "2026-12-19",
+    "summary": "Attackers used Dicker Data's Microsoft partner access on 19 and 20 December to create admin accounts in customer tenants. Dicker Data says to look at sign-ins from anywhere in these three ranges. Also check by hand for accounts and apps whose names start with zz, zed or gdapops followed by numbers, which the lookup does not search for.",
+    "sources": [
+      "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy",
+      "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+    ],
+    "indicators": [
+      "38.179.74.0/24",
+      "149.126.93.0/24",
+      "154.64.155.0/24"
+    ]
+  },
+  {
+    "id": "ivanti-itsm-2026-12",
+    "name": "Ivanti cloud ITSM (December 2026)",
+    "vendor": "Ivanti",
+    "date": "2026-12-17",
+    "summary": "Attackers read the credentials customers had given Ivanti's cloud service desk and from 18 December signed in to customer tenants as the Ivanti connector app. Between 18 and 21 December they added their own secrets and certificates to other apps, so replacing the Ivanti credential alone can leave a way back in. The addresses come from Microsoft and Ivanti. The app is your own registration, so it is found by name. The python-requests, Python-urllib and curl user agents Microsoft lists are left out because they match ordinary tools.",
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "https://otecosystem.com/ivanti-itsm-cloud-breach-storm-3429/",
+      "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    ],
+    "indicators": [
+      "43.162.217.241",
+      "43.162.133.89",
+      "119.28.10.96",
+      "101.32.76.2",
+      "43.132.115.221",
+      "43.132.131.52",
+      "43.162.132.81",
+      "101.32.72.225",
+      "43.132.193.105",
+      "43.154.207.124",
+      "129.226.120.225",
+      "43.135.41.35",
+      "43.135.19.148",
+      "43.129.162.44",
+      "43.135.87.132",
+      "43.135.15.21",
+      "43.132.198.185",
+      "43.132.192.10",
+      "101.32.202.214",
+      "124.156.107.54",
+      "43.159.193.195",
+      "150.109.104.46",
+      "101.32.207.229",
+      "129.226.67.248",
+      "AppName: Ivanti"
     ]
   },
   {
@@ -226,6 +384,100 @@
       "196.156.198.224",
       "200.26.177.53",
       "201.32.180.45"
+    ]
+  },
+  {
+    "id": "msp-process-2026-11",
+    "name": "MSP Process (November 2026)",
+    "vendor": "MSP Process",
+    "date": "2026-11-06",
+    "summary": "Attackers took integration secrets and admin tokens from MSP Process and used them in customer tenants on 6 and 7 November. Most of these addresses are shared Microsoft Azure addresses, so a match is weak unless it comes with an unexpected app credential, role assignment or account. The MSP Process apps can appear as Authenticator, Password Reset, Contacts Sync or Identity Management; they are not searched by name because Microsoft's own apps use similar names. MSP Process's own address is 64.236.54.139.",
+    "sources": [
+      "https://www.thestack.technology/msp-software-firm-hacked-with-customer-entra-environments-now-getting-pwned/",
+      "https://fieldeffect.com/blog/msp-process-incident",
+      "https://www.inforcer.com/insights/when-a-gdap-vendor-is-breached-check-your-own-tenant"
+    ],
+    "indicators": [
+      "143.198.68.206",
+      "187.15.92.123",
+      "178.61.224.154",
+      "46.148.159.8",
+      "109.171.38.144",
+      "213.5.16.40",
+      "91.210.236.74",
+      "202.44.193.79",
+      "24.220.57.81",
+      "188.137.78.112",
+      "188.25.140.193",
+      "193.188.198.233",
+      "46.151.219.60",
+      "178.205.170.18",
+      "188.137.76.53",
+      "213.226.214.89",
+      "177.52.113.45",
+      "46.253.235.237",
+      "138.118.86.78",
+      "172.169.63.30",
+      "172.169.207.227",
+      "172.169.187.35",
+      "172.169.63.29",
+      "172.169.63.35",
+      "172.169.29.166",
+      "172.169.58.181",
+      "172.169.206.55",
+      "172.168.41.166",
+      "172.168.117.170",
+      "172.168.253.63",
+      "64.236.112.134",
+      "64.236.112.237",
+      "64.236.112.251",
+      "64.236.112.221",
+      "64.236.112.120",
+      "64.236.112.111",
+      "64.236.113.15",
+      "64.236.113.23",
+      "64.236.113.32",
+      "52.230.237.27",
+      "52.230.237.16",
+      "52.230.237.18",
+      "52.230.237.21",
+      "52.230.237.13",
+      "52.230.237.9",
+      "52.228.167.149",
+      "52.228.167.121",
+      "52.154.255.0",
+      "40.89.240.243",
+      "40.89.240.113",
+      "40.83.16.22",
+      "13.89.111.197",
+      "20.84.171.92",
+      "130.131.144.244",
+      "135.233.107.143",
+      "172.215.180.155"
+    ]
+  },
+  {
+    "id": "connectwise-cloud-backup-2026-10",
+    "name": "ConnectWise Cloud Backup (October 2026)",
+    "vendor": "ConnectWise",
+    "date": "2026-10-15",
+    "summary": "A ConnectWise Cloud Backup (formerly SkyKick) credential was used on 15 October to sign in to customer tenants, and the related Cloud Management apps then took admin roles and added secrets to other apps. The four addresses are the attacker's. The seven app ids are ConnectWise's own apps: finding one installed is expected if you used the product, so look at secrets added and changes made rather than at the app being there.",
+    "sources": [
+      "https://www.mitiga.io/blog/connectwise-breach-entra-app-abuse",
+      "https://thecybersecguru.com/news/connectwise-cloud-backup-breach/"
+    ],
+    "indicators": [
+      "144.172.64.128",
+      "144.172.64.99",
+      "144.172.64.60",
+      "144.172.94.243",
+      "506e08f9-6e9a-4da4-942b-a099a03644ae",
+      "2399d300-6fca-4e6a-a686-399fefe75b83",
+      "24205314-2b89-4e07-a2a4-579e898a5640",
+      "b78f6a77-d4e5-46fb-87e5-d1648bd02519",
+      "0de14c77-b9b0-4137-9360-34878a929827",
+      "412dcf96-176d-4b3a-a1b0-4981ad66971e",
+      "b2b55f5b-7758-4719-8d8f-88ae172e6bdb"
     ]
   }
 ]

@@ -36,10 +36,3 @@ An indicator is one of:
 CIPP reads [`collection.json`](collection.json), which is built from the files in `incidents/` every time one changes. Do not edit `collection.json` by hand; your change would be overwritten.
 
 To check your file before opening a pull request, run `python build.py --check`.
-
-## Advisories without indicators
-
-These were checked and publish no indicators, so there is nothing to look up:
-
-* Zapier, [security bulletin of 31 December 2026](https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool)
-* Zoho, [security notice of 30 December 2026](https://blog.zoho.com/general/security-notice.html)
