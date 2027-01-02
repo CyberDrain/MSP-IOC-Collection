@@ -1,0 +1,16 @@
+{
+  "name": "MigrationWiz app secrets (January 2027)",
+  "vendor": "BitTitan",
+  "date": "2027-01-01",
+  "start": "2026-12-26",
+  "summary": "Someone is signing in with the client secrets of app registrations that customers made for MigrationWiz (BitTitan) migrations, and asking for Azure Resource Manager, Key Vault and Cognitive Services instead of Exchange or SharePoint. Where the secrets came from is not known and BitTitan has not confirmed anything. The app is your own registration and can have any name, so also go through your app registrations by hand; an old migration app that is found should be deleted or get a new secret. The address was also used for failed password sign-ins against users. The curl/7.88.1 user agent that was reported is left out because it matches an ordinary tool.",
+  "sources": [],
+  "indicators": [
+    "142.86.135.5",
+    "AppName: MigrationWiz",
+    "AppName: Migration Wiz",
+    "AppName: MigWiz",
+    "AppName: BitTitan",
+    "AppName: Bit-Titan"
+  ]
+}
